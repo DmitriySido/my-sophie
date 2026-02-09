@@ -1,0 +1,266 @@
+/*Обнуление*/
+*{
+	padding: 0;
+	margin: 0;
+	border: 0;
+}
+*,*:before,*:after{
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+}
+:focus,:active{outline: none;}
+a:focus,a:active{outline: none;}
+nav,footer,header,aside{display: block;}
+html,body{
+	height: 100%;
+	width: 100%;
+	font-size: 100%;
+	line-height: 1;
+	font-size: 16px;
+	-ms-text-size-adjust: 100%;
+	-moz-text-size-adjust: 100%;
+	-webkit-text-size-adjust: 100%;
+}
+input,button,textarea{font-family:inherit;}
+input::-ms-clear{display: none;}
+button{cursor: pointer;}
+button::-moz-focus-inner {padding:0;border:0;}
+a,a:hover{text-decoration: none;}
+ul li{list-style: none;}
+img{vertical-align: top;}
+h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: 400;}
+
+hr{
+  border: 0;
+  margin: 10px 0px 0px 0px;
+  display: block;
+  background-color: lightgray;
+
+  width: 100%;
+  height: 1px;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+hr{
+  border: 0;
+  margin: 10px 0px 0px 0px;
+  display: block;
+  background-color: lightgray;
+
+  width: 100%;
+  height: 1px;
+}
+/*--------------------*/
+
+/*Slider*/
+::-webkit-scrollbar {
+  width: 9px;
+  height: auto;
+  background-color: #010027;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fff;
+  border-radius: 10px;
+}
+
+
+body{
+  overflow-x: hidden;
+  overflow-y: hidden;
+  background: #69AAFF;
+  color: #fff;
+  
+  font-family: var(--font-roboto), sans-serif;
+  font-weight: 500;
+
+  text-align: center;
+}
+
+
+.home {
+  display: flex;
+  justify-content: center; /* горизонтально */
+  align-items: center;     /* вертикально */
+  height: 88vh;           /* на весь экран */
+  text-align: center;
+  flex-direction: column;  /* чтобы элементы шли сверху вниз */
+}
+
+.main-container{
+  width: 100%;
+  max-width: 1080px;
+
+  padding: 40px 0px;
+  margin: 0 auto;
+}
+
+.title{
+  font-weight: 700;
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 15px;
+
+  max-width: 360px;
+}
+
+.subtitle{
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 100;
+  text-align: center;
+  opacity: 0.8;
+
+  width: 360px;
+}
+
+.or{
+  font-weight: 700;
+  font-size: 16px;
+  text-align: center;
+  margin: 10px 0px;
+}
+
+.button-wrapper{
+  position: absolute;
+  bottom: 90px;  
+  left: 50%; 
+  transform: translateX(-50%);
+}
+
+.helper{
+  position: absolute;
+  bottom: 40px;     /* отступ от низа */
+  left: 50%;        /* центр по горизонтали */
+  transform: translateX(-50%);
+  width: 100%;
+
+  font-size: 12px;
+  font-weight: 100;
+  opacity: 0.2;
+}
+
+.images-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 100px);
+  gap: 16px;
+  justify-content: center;
+
+  position: absolute;
+  top:40%;
+  left:50%;
+  transform:translate(-50%, -50%);
+}
+
+.image-item {
+  width: 100px;
+  height: 100px;
+  background-color: #57A0FF;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  top: 20px;
+  box-shadow: 0px 0px 15px #00000062;
+}
+
+.yellow {
+  color: #facc15;
+}
+
+.red{
+ color: red;
+}
+
+.orange{
+ color: orange;
+}
+
+.purple{
+ color: purple;
+}
+
+.blue{
+ color: blue;
+}
+
+.lightblue{
+ color: lightblue;
+}
+
+.green{
+ color: greenyellow;
+}
+
+.pink{
+ color: palevioletred;
+}
+
+
+/* TOGETHER */
+.days-together{
+  background: linear-gradient(0deg,rgb(93, 150, 226) 10%, rgba(104, 166, 249, 1) 100%);
+  padding: 25px 10px;
+  max-width: 285px;
+  width: 100%;
+  border-radius: 100px;
+  margin: 0 auto;
+  box-shadow: 0 0 15px #0000005b;
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.days-together p {
+  font-size: 14px;
+  font-weight: 200;
+}
+
+.days-together h2 {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+
+
+.button-wrapper button {
+  opacity: 0;
+  transform: translateX(-50%) translateY(20px);
+  transition: all 0.5s ease;
+}
+
+.button-wrapper.show button {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0px);
+}
+
+/* задержка для каждой кнопки */
+.button-wrapper.show button:nth-child(2) { transition-delay: 0.1s; }
+.button-wrapper.show button:nth-child(3) { transition-delay: 0.2s; }
+.button-wrapper.show button:nth-child(4) { transition-delay: 0.3s; }
+.button-wrapper.show button:nth-child(5) { transition-delay: 0.4s; }
+
+
+
+.images-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.image-item {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  opacity: 0;
+  transform: translateY(20px) scale(0.96);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.images-wrapper.show .image-item {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}

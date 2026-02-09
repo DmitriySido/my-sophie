@@ -1,0 +1,45 @@
+.button{
+  cursor: pointer;
+  width: 100%;
+  width: 360px;
+  height: 55px;
+  padding: 16px;
+  background: linear-gradient(0deg,rgb(71, 140, 231) 10%, rgba(82, 152, 243, 1) 100%);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 5px 10px #00000048;
+  border-radius: 100px;
+  border: none;
+
+  position: absolute;
+  bottom: 0px;  
+  left: 50%; 
+  transform: translateX(-50%);
+
+  transition: all .3s ease-in-out;
+}
+
+.button:active{
+  transition: all .3s ease-in-out;
+  background: linear-gradient(0deg,rgb(58, 119, 199) 10%, rgb(59, 134, 233) 100%);
+}
+
+.button.bottom{
+  bottom: 105px;
+}
+
+.button.default{
+  bottom: 40px;
+}
+
+
+/* WRAPPER BUTTONS */
+.button-wrapper .button{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  margin-bottom: 15px;
+  background: linear-gradient(0deg,rgb(71, 140, 231) 10%, rgba(82, 152, 243, 1) 100%);
+}
+

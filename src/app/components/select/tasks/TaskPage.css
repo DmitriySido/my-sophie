@@ -1,0 +1,138 @@
+.task-page-inner{
+  position: absolute;
+  top:70px;
+  left:50%;
+  transform:translate(-50%, -50px);
+  padding: 0px 10px;
+  text-align: left;
+  max-width: 1080px;
+  width: 100%;
+
+}
+.for-sof{
+  text-align: left;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.task-item{
+  border-radius: 10px;
+  box-shadow: 0 0 15px #00000042;
+  margin-bottom: 15px;
+  padding: 12px 10px;
+  background: #57A0FF;
+}
+
+.help-text{
+  font-size: 12px;
+  font-weight: 200;
+  margin-bottom: 10px;
+}
+
+.task-text{
+  font-style: 14px;
+  letter-spacing: 0.7px;
+  font-weight: 400;
+}
+
+.color-list{
+  padding: 10px;
+  border-radius: 10px;
+  background: #69AAFF;
+  box-shadow: 0 0 10px #0000003d;
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.color-block {
+  box-shadow: 0 0 10px #0000003d;
+  margin: 3px;
+}
+
+.emoji-list{
+  padding: 10px;
+  border-radius: 10px;
+  background: #69AAFF;
+  box-shadow: 0 0 10px #0000003d;
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.emoji-block{
+  width: 30px;
+  height: 30px;
+  background: #4797FF;
+  box-shadow: 0 0 10px #0000002c;
+  border-radius: 3px;
+  position: relative;
+  margin: 3px;
+}
+
+.emoji-block span{
+  font-size: 12px;
+  position: absolute;
+  top: 50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+}
+
+.block-yellow{
+  width: 25px;
+  height: 25px;
+  background: #F6FF00;
+  border-radius: 3px;
+}
+
+.block-pink{
+  width: 25px;
+  height: 25px;
+  background: #FB00FF;
+  border-radius: 3px;
+}
+
+.block-green{
+  width: 25px;
+  height: 25px;
+  background: #00FF37;
+  border-radius: 3px;
+}
+
+.block-red{
+  width: 25px;
+  height: 25px;
+  background: #FF0004;
+  border-radius: 3px;
+}
+
+.block-blue{
+  width: 25px;
+  height: 25px;
+  background: #1A00FF;
+  border-radius: 3px;
+}
+
+.block-purple{
+  width: 25px;
+  height: 25px;
+  background: #7300FF;
+  border-radius: 3px;
+}
+
+.block-lightblue{
+  width: 25px;
+  height: 25px;
+  background: #00B2FF;
+  border-radius: 3px;
+}
+
+.block-orange{
+  width: 25px;
+  height: 25px;
+  background: #FF8000;
+  border-radius: 3px;
+}

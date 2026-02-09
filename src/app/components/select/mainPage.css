@@ -1,0 +1,71 @@
+.main-page{
+  width: 100%;
+}
+
+.footer-navigation{
+  width: 100%;
+  height: 70px;
+  background: #57A0FF;
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  box-shadow: 0px -10px 10px rgba(0, 0, 0, 0.096);
+}
+
+.navigation-list{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 42px 0px 42px;
+}
+
+.navigation-item {
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  position: relative; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  bottom: 10px;
+}
+
+.navigation-item.active {
+  opacity: 1;
+  transform: translateY(-10px); /* поднимаем всю кнопку */
+  z-index: 2;
+}
+
+.navigation-item .circle {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  /* background: #7759CC; */
+  border-radius: 50%;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  z-index: -1;
+  /* box-shadow: 0px 0px 12px #00000015; */
+  transition: transform 0.3s ease;
+}
+
+.navigation-item.active .circle {
+  transform: translateX(-50%) scale(1);
+}
+
+.nav-img {
+  margin-bottom: 4px;
+  transition: margin-bottom 0.3s ease;
+}
+
+.navigation-item.active .nav-img {
+  margin-bottom: 12px; /* поднимаем только картинку */
+}
+
+.navigation-text {
+  font-size: 14px;
+  transition: color 0.3s ease; /* или добавить transform, если нужно */
+  margin-top: -10px;
+}
