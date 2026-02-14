@@ -1,3 +1,8 @@
+.task-page {
+  min-height: 100vh; /* чтобы страница занимала весь экран */
+  overflow-y: auto;  /* включаем вертикальный скролл */
+}
+
 .task-page-inner{
   position: absolute;
   top:70px;
@@ -7,7 +12,7 @@
   text-align: left;
   max-width: 1080px;
   width: 100%;
-
+  padding-bottom: 100px;
 }
 .for-sof{
   text-align: left;
@@ -135,4 +140,35 @@
   height: 25px;
   background: #FF8000;
   border-radius: 3px;
+}
+
+/* LEVELS */
+
+.level-item{
+  width: 55px;
+  height: 55px;
+  background: #4797FF;
+  margin: 3px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #0000002c;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1 / 1;
+  cursor: pointer;
+}
+
+.level-item:active{
+  transform: scale(1.05);
+}
+
+.level-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+  margin-top: 20px;
 }

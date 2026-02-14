@@ -14,12 +14,14 @@ import PhotoPage from "./components/select/PhotoPage";
 import FearsPage from "./components/select/FearsPage";
 import TaskPage from "./components/select/tasks/TaskPage";
 
+
+
 export default function Home() {
   const [screen, setScreen] = useState(1); // текущий экран
 
   return (
     <div className="home">
-    {![1, 6, 7, 8, 9].includes(screen) && (
+    {![1, 6, 7, 8, 9, 111].includes(screen) && (
       <MainSelectionPage setScreen={setScreen} />
     )}
 

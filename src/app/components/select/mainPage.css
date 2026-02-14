@@ -10,6 +10,7 @@
   bottom: 0px;
   left: 0px;
   box-shadow: 0px -10px 10px rgba(0, 0, 0, 0.096);
+  z-index: 9999;
 }
 
 .navigation-list{

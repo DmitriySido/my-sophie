@@ -96,7 +96,7 @@ const slides: Slide[] = [
   },
   {
     mainText: "«Каждый момент с тобой для меня особенный»",
-    highlightWord: "Кажый",
+    highlightWord: "«Каждый",
     colorText: 'lightblue',
     subText:"Даже в тишине рядом с тобой я чувствую тепло, спокойствие и то самое «мы»",
   },

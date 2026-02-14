@@ -66,8 +66,8 @@ const slides: Slide[] = [
   },
   {
     mainText: "«Ты моя гармония, мой покой и вдохновение»",
-    highlightWord: "",
-    colorText: '',
+    highlightWord: "моя",
+    colorText: 'pink',
     subText:"Рядом с тобой я нахожу ответы на все свои вопросы.",
   },
   {

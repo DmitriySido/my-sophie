@@ -35,39 +35,6 @@ const MainSelectionPage: React.FC<MainSelectionPageProps> = ({ setScreen }) => {
           ))}
         </ul>
       </div>
-
-
-
-
-
-
-
-
-
-
-      {/* <Button
-        textInButton="Наши фоточки"
-        onClick={() => setScreen(5)}
-        buttonPosition="top"
-      />
-
-      <p className="title center">Выбирай</p>
-
-      <div className="button-wrapper">
-        <Button
-          textInButton="Разговор о важном"
-          onClick={() => setScreen(3)}
-          buttonPosition="top"
-        />
-
-        <p className="or">Или</p>
-
-        <Button
-          textInButton="Разговор о наболевшем"
-          onClick={() => setScreen(4)}
-          buttonPosition="bottom"
-        />
-      </div> */}
     </div>
   );
 };
